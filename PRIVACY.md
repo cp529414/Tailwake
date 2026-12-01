@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Effective date: November 24, 2026
+Effective date: December 1, 2026
 
 [Tailwake home](README.md)
 
@@ -20,7 +20,7 @@ Local wakes send a Wake-on-LAN packet to your chosen network. Remote wakes conne
 
 Basic uses the Google Mobile Ads SDK and the Unity LevelPlay SDK for its banners, and Google's User Messaging Platform (UMP) to manage applicable consent and privacy choices. Google and Unity may process IP addresses and approximate location inferred from them, device or app identifiers, crash and performance information, advertising data, and ad interactions to deliver, measure, secure, and improve advertising services. Both may use data for advertising measurement and analytics even though Tailwake does not add a separate analytics product. See [Google's privacy policy](https://policies.google.com/privacy), [how Google uses information from apps](https://policies.google.com/technologies/partner-sites), and [Unity's privacy policy](https://unity.com/legal/privacy-policy).
 
-Basic does not ask for Apple's App Tracking Transparency permission and does not track you across other companies' apps and websites. The advertising identifier (IDFA) is therefore not available to Google or Unity through Basic. Unity and Google may still process IP addresses and other device information to deliver, measure, and secure ads. Basic requests non-personalized advertising from Google, disables Google's publisher first-party ID and optional device-location collection, and Tailwake does not request Location permission for advertising. These choices do not mean that ads process no data: non-personalized ads can still use storage or identifiers for security, frequency limits, and measurement. Google can infer approximate location from an IP address even when optional location collection is off.
+Basic asks for Apple's App Tracking Transparency permission before it starts Unity LevelPlay. If you allow tracking, the advertising identifier (IDFA) becomes available to Google's and Unity's advertising software. Unity may use it and other device identifiers to show more relevant ads and measure them, including across other companies' apps and websites. Google may use it to deliver, measure, and secure ads, which Basic still requests as non-personalized. If you decline, the advertising identifier is not available to Google or Unity. You can change this at any time in iOS Settings > Privacy & Security > Tracking. Basic requests non-personalized advertising from Google, disables Google's publisher first-party ID and optional device-location collection, and Tailwake does not request Location permission for advertising. These choices do not mean that ads process no data: non-personalized ads can still use storage or identifiers for security, frequency limits, and measurement. Google can infer approximate location from an IP address even when optional location collection is off.
 
 Where required, UMP presents consent or privacy choices before ad requests are allowed, and Unity LevelPlay receives that consent signal. Use **Privacy choices** in the app when available to review or change your choices, including applicable US state sale/sharing opt-outs; where Privacy choices are required, Tailwake also tells Unity not to sell or share your personal information. Declining consent does not remove manual wake functionality. An ad may be unavailable when consent, network conditions, or other requirements prevent it. Pro does not load banner ads.
 
@@ -30,7 +30,7 @@ Apple processes Pro purchases and offer-code redemptions. Pro uses verified Stor
 
 ## Permissions and controls
 
-Local Network access allows local wake and verification operations. Notifications are optional and report wake outcomes. Change these permissions in iOS Settings. Advertising consent and Apple's system permissions are separate controls. Basic does not request Apple's tracking permission.
+Local Network access allows local wake and verification operations. Notifications are optional and report wake outcomes. Change these permissions in iOS Settings. Advertising consent, Apple's tracking permission, and Apple's other system permissions are separate controls. Allowing tracking is optional and does not change how wakes work.
 
 ## Children
 
@@ -38,7 +38,7 @@ Tailwake is not directed to children. It has no content made specifically for ch
 
 ## Your rights and choices
 
-Depending on where you live, you may have rights to access, correct, delete, or restrict the use of your personal information, to object to its processing, to withdraw consent at any time, and to opt out of its sale or sharing. Tailwake has no account and no developer-operated server that holds your data, so the information described above stays on your device. For information held by Google or Unity, use **Privacy choices** in the app when available, or the providers' own privacy controls (see [Google's privacy policy](https://policies.google.com/privacy) and [Unity's privacy policy](https://unity.com/legal/privacy-policy)). For anything else, use the developer contact details on Tailwake's App Store listing.
+Depending on where you live, you may have rights to access, correct, delete, or restrict the use of your personal information, to object to its processing, to withdraw consent at any time, and to opt out of its sale or sharing. Tailwake has no account and no developer-operated server that holds your data, so the information described above stays on your device. For information held by Google or Unity, use **Privacy choices** in the app when available, the Tracking setting in iOS Settings, or the providers' own privacy controls (see [Google's privacy policy](https://policies.google.com/privacy) and [Unity's privacy policy](https://unity.com/legal/privacy-policy)). For anything else, use the developer contact details on Tailwake's App Store listing.
 
 ## Deletion and questions
 

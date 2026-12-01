@@ -1,6 +1,6 @@
 # Terms of Use
 
-Effective date: November 24, 2026
+Effective date: December 1, 2026
 
 [Tailwake home](README.md)
 
