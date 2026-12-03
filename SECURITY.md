@@ -6,7 +6,12 @@ This policy covers Tailwake (Basic) and Tailwake Pro for iPhone and iPad, publis
 
 ## Reporting a vulnerability
 
-Email **[cp529414@gmail.com](mailto:cp529414@gmail.com)** with "Security" in the subject. Please include:
+Report privately in either of these ways:
+
+- On GitHub, open this repository's **Security** tab and choose **[Report a vulnerability](https://github.com/cp529414/Tailwake/security/advisories/new)**. Only you and the repository maintainers can see the report.
+- Email **[cp529414@gmail.com](mailto:cp529414@gmail.com)** with "Security" in the subject.
+
+Please include:
 
 - the edition and version (shown in the app's About section),
 - what an attacker could do, and the steps to reproduce it,
