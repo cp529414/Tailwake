@@ -27,3 +27,5 @@ In Tailwake Pro, open the info menu and choose **Plans**, or open the support sc
 ## Contact
 
 For questions or bug reports, start a discussion at [github.com/cp529414/Tailwake/discussions](https://github.com/cp529414/Tailwake/discussions). Do not include SSH credentials or other secrets.
+
+For privacy requests, email [cp529414@gmail.com](mailto:cp529414@gmail.com). To report a security vulnerability privately, see the [security policy](SECURITY.md).
