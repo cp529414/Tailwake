@@ -27,3 +27,5 @@
 ## 聯絡方式
 
 如有問題或錯誤回報，請至 [github.com/cp529414/Tailwake/discussions](https://github.com/cp529414/Tailwake/discussions) 發起討論。請勿附上 SSH 憑證或其他機密資料。
+
+隱私相關請求請寄信至 [cp529414@gmail.com](mailto:cp529414@gmail.com)。若要私下回報安全漏洞，請參閱[安全政策（英文）](SECURITY.md)。

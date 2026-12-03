@@ -6,7 +6,7 @@ Effective date: December 1, 2026
 
 ## Publisher
 
-Tailwake is provided by the developer identified on its App Store listing. Use the developer contact information on that listing for questions.
+Tailwake and Tailwake Pro are published by Nai Liao. For questions, email [cp529414@gmail.com](mailto:cp529414@gmail.com).
 
 ## Authorized use
 
