@@ -54,7 +54,7 @@ h1, h2, h3 { font-weight: 500; line-height: 1.2; margin: 0; }
 .site-header .wrap { display: flex; align-items: center; gap: 8px 24px; min-height: 64px; }
 .brand { margin-right: auto; font-size: 1.25rem; font-weight: 500; letter-spacing: -.01em; color: var(--ink); text-decoration: none; }
 .brand:hover { color: var(--ink); }
-nav { display: flex; gap: 4px; }
+nav { display: flex; flex-wrap: wrap; gap: 4px; }
 nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px; border-radius: 8px; font-size: .9375rem; font-weight: 500; color: var(--ink); text-decoration: none; transition: background-color 150ms var(--ease), color 150ms var(--ease); }
 nav a:hover { background: var(--alt); color: var(--ink); }
 nav a[aria-current="page"] { color: var(--accent); }
@@ -155,5 +155,3 @@ th { background: var(--alt); font-weight: 500; }
 @media (prefers-reduced-motion: reduce) {
   * { transition-duration: 1ms !important; }
 }
-
-.prose img { display: block; max-width: 100%; height: auto; margin: 12px 0 4px; border-radius: 12px; }
