@@ -8,6 +8,8 @@
 | Shortcuts and scheduled automation | Not included | Included |
 | Ads | Bottom banners when available | No ads |
 
+[Get Tailwake Pro on the App Store](https://apps.apple.com/app/id6833584779)
+
 Basic's manual wakes are free and unlimited. Tailwake Pro needs an active monthly, annual, or lifetime plan to send wakes.
 
 ## Tailwake Pro plans

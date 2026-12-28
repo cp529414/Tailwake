@@ -8,6 +8,8 @@
 | 捷徑與排程自動化 | 不提供 | 提供 |
 | 廣告 | 廣告可用時在底部顯示橫幅 | 無廣告 |
 
+[在 App Store 取得 Tailwake Pro](https://apps.apple.com/app/id6833584779)
+
 基本版的手動喚醒免費且不限次數。Tailwake Pro 需要有效的月訂閱、年訂閱或永久方案才能傳送喚醒指令。
 
 ## Tailwake Pro 方案
