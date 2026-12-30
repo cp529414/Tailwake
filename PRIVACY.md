@@ -18,7 +18,7 @@ PC names, addresses, MAC addresses, relay settings, and wake records are stored 
 
 ## Network activity
 
-Local wakes send a Wake-on-LAN packet to your chosen network. Remote wakes connect to the SSH relay you configure. Verification contacts your chosen TCP address and port. These operational records are not sent to the developer or included in advertising requests as custom targeting data.
+Local wakes send a Wake-on-LAN packet to your chosen network. Remote wakes connect to the SSH relay you configure. Verification pings your chosen PC address and, if you set one, connects to its TCP port. These operational records are not sent to the developer or included in advertising requests as custom targeting data.
 
 ## Advertising and consent
 
