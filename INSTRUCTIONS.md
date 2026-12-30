@@ -62,7 +62,7 @@ A Raspberry Pi is one option, but any always-on Linux single-board computer can 
 
 | Tool | What it sends | What the relay needs |
 | --- | --- | --- |
-| `etherwake` | A raw Ethernet frame | Root access and the local network interface; supports SecureOn |
+| `etherwake` | A raw Ethernet frame | Root access (or passwordless `sudo` for `etherwake`) and the local network interface; supports SecureOn |
 | `wakeonlan` | A UDP WoL magic packet | No root access or interface selection; does not support SecureOn |
 
 Your relay must be reachable from Tailwake and able to reach the target PC’s local broadcast or VLAN segment. Tailwake can show the commands it uses before you confirm an installation, then offer to install a missing wake tool with the relay device’s package manager. Installation needs internet access and may need root or passwordless `sudo` on the relay device.
@@ -79,12 +79,12 @@ Tailwake pins a relay’s SSH host key after its first successful connection. If
 2. Enter the PC’s name and MAC address.
 3. Choose **Local (UDP)** when you are on the same network, or **Relay (SSH)** for remote wakes.
 4. For a relay, enter the SSH connection details, choose password or Ed25519-key authentication, and select `etherwake` or `wakeonlan`.
-5. Optionally turn on **Verify** and enter a TCP service on the PC, such as Remote Desktop on port 3389.
+5. Optionally turn on **Verify** and enter the PC’s address. Adding a TCP port, such as 3389 for Remote Desktop, gives a more reliable answer.
 6. Test the wake while the PC is still on, before relying on it remotely.
 
 ## Verify and log
 
-With **Verify before waking**, Tailwake checks the configured TCP address and port and skips the wake when the PC already answers. **Verify after waking** checks once after the selected 1–60 minute delay (five minutes by default).
+With **Verify before waking**, Tailwake pings the PC, tries the TCP port if you set one, and skips the wake when the PC already answers. **Verify after waking** checks once after the selected 1–60 minute delay (five minutes by default).
 
 The **Wake Log** keeps each wake attempt, follow-up verification, and relay-tool installation result on your device. For waking a PC by voice or on a schedule without opening the app, see [Automate Wakes](AUTOMATION.md).
 
